@@ -7,7 +7,7 @@
 **Getting started**
 
 - [[Code of conduct]]
-- [[How to set up your development environment]]
+- The cogent3 [developer environment setup](https://github.com/cogent3/c3dev/wiki/How-to-set-up-your-development-environment) instructions are a great place to for guidance on configuring your system.
 - [[The development workflow]]
 - [[Development practices for diverse-seq]]
 
