@@ -1,0 +1,1 @@
+We do not have diverse-seq specific resources (like a Docker contained), but our process is aligned with that of cogent3's. So read the [cogent3 workflow](https://github.com/cogent3/c3dev/wiki/The-development-workflow) page. While that is specific for cogent3, it applies to all open source projects!
