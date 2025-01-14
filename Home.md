@@ -18,12 +18,12 @@ Here you will find important information about how to contribute to the DiverseS
 
 **Types of issues**
 
-- [[Adding a new feature]]
-- [[Contributing documentation]]
+- [Adding a new feature](https://github.com/cogent3/c3dev/wiki/Adding-a-new-feature)
+
 
 **Coding guidelines**
 
-We employ the cogent3 guidelines for
+We employ the cogent3 guidelines for:
 
 - [Code style](https://github.com/cogent3/c3dev/wiki/Coding-style)
 - [Writing tests](https://github.com/cogent3/c3dev/wiki/Testing-code)
