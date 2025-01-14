@@ -10,8 +10,7 @@
 
 
 **Types of issues**
-- [[Adding a new feature]]
-- [[Contributing documentation]]
+- [Adding a new feature](https://github.com/cogent3/c3dev/wiki/Adding-a-new-feature)
 
 **Guidelines**
 
