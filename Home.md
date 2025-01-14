@@ -14,7 +14,7 @@ Here you will find important information about how to contribute to the DiverseS
 - [[Code of conduct]]
 - The `cogent3` [developer environment setup](https://github.com/cogent3/c3dev/wiki/How-to-set-up-your-development-environment) instructions are a great place to go for guidance on configuring your system.
 - The `cogent3` [development workflow](https://github.com/cogent3/c3dev/wiki/The-development-workflow) outlines the workflow used in `DiverseSeq`.
-- The development practices for `DiverseSeq` mirror [those for cogent3](https://github.com/cogent3/c3dev/wiki/The-development-workflow), remember to replace command line usages of `cogent3` with `DiverseSeq`!
+- The `cogent3` [development practices](https://github.com/cogent3/c3dev/wiki/The-development-workflow) mirror those used for `DiverseSeq`, remember to replace command line usages of `cogent3` with `DiverseSeq`!
 
 **Types of issues**
 
