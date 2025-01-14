@@ -5,10 +5,14 @@
 **Getting started**
 - [[Code of conduct]]
 - [How to set up your development environment](https://github.com/cogent3/c3dev/wiki/How-to-set-up-your-development-environment)
+- [The development workflow](https://github.com/cogent3/c3dev/wiki/The-development-workflow)
 
 
 **Types of issues**
-
+- [[Adding a new feature]]
+- [[Contributing documentation]]
 
 **Guidelines**
 
+- [Code style](https://github.com/cogent3/c3dev/wiki/Coding-style)
+- [Writing tests](https://github.com/cogent3/c3dev/wiki/Testing-code)
